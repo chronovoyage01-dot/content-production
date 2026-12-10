@@ -21,8 +21,8 @@ Use the specialist collections in this repository as a production pipeline.
 1. **Brief** - capture audience, duration, orientation, platform, facts,
    brand constraints, and deliverables.
 2. **Story** - create the beat sheet and approve the fact-sensitive script.
-3. **Visual plan** - decide between code-rendered, generative, live-action,
-   motion-graphics, and Three.js scenes.
+3. **Visual plan** - decide between code-rendered, generative, live-action, and
+   motion-graphics approaches.
 4. **Assets** - produce or license images, audio, 3D, models, and footage.
    Record provenance and credits.
 5. **Draft** - produce a low-resolution or short draft with real timings.

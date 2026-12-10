@@ -27,7 +27,7 @@ The orchestration skill is [`skills/content-production/SKILL.md`](skills/content
 
 1. **Brief** - define audience, duration, format, platform, message, and constraints.
 2. **Story** - produce the script and approval-ready beat sheet.
-3. **Visual plan** - choose cinematic, motion-graphics, live-media, or Three.js scenes.
+3. **Visual plan** - choose a cinematic, motion-graphics, or live-media approach.
 4. **Assets** - generate or collect footage, images, 3D assets, voice, and sound.
 5. **Draft** - render a low-resolution or short draft with real timing.
 6. **Review** - approve story, visuals, facts, music, credits, and brand constraints.
