@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Content Production">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090b10"/>
+      <stop offset="1" stop-color="#17142a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5a5f"/>
+      <stop offset="0.52" stop-color="#9d72ff"/>
+      <stop offset="1" stop-color="#58c4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.09">
+    <path d="M0 310L1200 110"/>
+    <path d="M0 350L1200 150"/>
+    <path d="M0 390L1200 190"/>
+  </g>
+  <rect x="72" y="68" width="8" height="284" rx="4" fill="url(#accent)"/>
+  <text x="124" y="156" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="760">CONTENT PRODUCTION</text>
+  <text x="128" y="214" fill="#d9d7e5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28">Cinematic storytelling + 3D scenes + finished video</text>
+  <g transform="translate(128 272)">
+    <rect width="196" height="46" rx="23" fill="#ff5a5f" fill-opacity="0.16" stroke="#ff7a7e" stroke-opacity="0.45"/>
+    <text x="98" y="30" text-anchor="middle" fill="#ffdddE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">STORY</text>
+    <path d="M212 23H252" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <rect x="268" width="196" height="46" rx="23" fill="#9d72ff" fill-opacity="0.16" stroke="#b89cff" stroke-opacity="0.45"/>
+    <text x="366" y="30" text-anchor="middle" fill="#e8defF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">BUILD</text>
+    <path d="M480 23H520" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <rect x="536" width="196" height="46" rx="23" fill="#58c4ff" fill-opacity="0.16" stroke="#82d3ff" stroke-opacity="0.45"/>
+    <text x="634" y="30" text-anchor="middle" fill="#d6efff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">RENDER</text>
+  </g>
+</svg>
