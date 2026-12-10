@@ -1,6 +1,6 @@
 # Attribution
 
-This repository merges the following public source projects. Source revisions
+This repository includes the following public source projects. Source revisions
 captured when this repository was assembled:
 
 | Source | Repository | License | Source commit |

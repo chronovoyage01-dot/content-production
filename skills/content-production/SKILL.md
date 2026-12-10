@@ -11,9 +11,9 @@ Use the specialist collections in this repository as a production pipeline.
 
 1. Use `skills/cinematic/cinematic-film/SKILL.md` for documentary, explainer,
    launch-film, and code-rendered cinematic storytelling.
-2. Use `skills/open-montage/<skill>/SKILL.md` for media generation, editing,
+2. Use `skills/video-production/<skill>/SKILL.md` for media generation, editing,
    motion graphics, audio, avatars, Remotion, FFmpeg, and provider APIs.
-3. Use `skills/threejs/orchestration/threejs-director/SKILL.md` to route
+3. Use `skills/3d-production/orchestration/threejs-director/SKILL.md` to route
    interactive or rendered Three.js work, then load the matched specialist skill.
 
 ## Production stages

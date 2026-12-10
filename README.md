@@ -1,28 +1,32 @@
 # Content Production
 
-A public collection of agent skills for producing cinematic video, open video
-production workflows, and Three.js scenes.
+**A complete agent skill suite for planning and producing cinematic, interactive,
+and 3D video content.**
 
-## Layout
+Content Production provides one consistent workflow from brief and storyboard
+through asset generation, 3D scene creation, editing, sound, captions, and
+final rendering.
 
-- `skills/cinematic/` - code-rendered documentary and explainer films.
-- `skills/open-montage/` - video generation, editing, animation, rendering,
+## Skill areas
+
+- **Cinematic direction** - code-rendered documentary and explainer films.
+- **Video production** - generation, editing, animation, rendering,
   audio, and motion-graphics skills.
-- `skills/threejs/` - specialist Three.js geometry, materials, lighting,
+- **Three.js production** - specialist geometry, materials, lighting,
   environments, characters, vehicles, physics, and orchestration skills.
-- `skills/content-production/SKILL.md` - routing skill that combines the sources
-  into a single production workflow.
 
-## Combined workflow
+## End-to-end workflow
 
 1. Develop the story and approval beats with the cinematic skill.
-2. Generate or assemble production assets with the OpenMontage skills.
-3. Build interactive or rendered 3D elements with the Three.js director.
+2. Generate or assemble production assets with the video-production skills.
+3. Build interactive or rendered 3D elements with the Three.js workflow.
 4. Edit, score, caption, and render the final deliverables.
 
-See `ATTRIBUTION.md` for source repositories and source commits.
+The entry point is [`skills/content-production/SKILL.md`](skills/content-production/SKILL.md).
 
 ## License
 
 This repository is licensed under the GNU Affero General Public License v3.0
-because it includes content from OpenMontage, which is AGPL-3.0 licensed.
+because one of its integrated production sources is AGPL-3.0 licensed.
+
+See [`ATTRIBUTION.md`](ATTRIBUTION.md) for upstream source information.
