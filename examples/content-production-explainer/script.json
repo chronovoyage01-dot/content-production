@@ -1,0 +1,94 @@
+{
+  "title": "Content Production",
+  "takes": [
+    {
+      "take": "T01_open",
+      "lines": [
+        {
+          "id": 1,
+          "text": "Good content is made, not merely posted.",
+          "spoken": "Good content is made, not merely posted.",
+          "hero": "the title CONTENT PRODUCTION, set big",
+          "typed": "CONTENT PRODUCTION",
+          "gap_after": 0.45
+        }
+      ]
+    },
+    {
+      "take": "T02_plan",
+      "lines": [
+        {
+          "id": 2,
+          "text": "Begin with an audience, a purpose, and a clear brief.",
+          "spoken": "Begin with an audience, a purpose, and a clear brief.",
+          "hero": "the BRIEF card",
+          "typed": "BRIEF",
+          "gap_after": 0.45
+        },
+        {
+          "id": 3,
+          "text": "Shape one useful idea into a story people can follow.",
+          "spoken": "Shape one useful idea into a story people can follow.",
+          "hero": "the STORY card",
+          "typed": "STORY",
+          "gap_after": 0.45
+        },
+        {
+          "id": 4,
+          "text": "Choose visuals and sound that make each point clear.",
+          "spoken": "Choose visuals and sound that make each point clear.",
+          "hero": "the VISUAL PLAN card",
+          "typed": "VISUAL PLAN",
+          "gap_after": 0.45
+        }
+      ]
+    },
+    {
+      "take": "T03_make",
+      "lines": [
+        {
+          "id": 5,
+          "text": "Build a rough cut, giving the story rhythm and shape.",
+          "spoken": "Build a rough cut, giving the story rhythm and shape.",
+          "hero": "the BUILD card",
+          "typed": "BUILD",
+          "gap_after": 0.45
+        },
+        {
+          "id": 6,
+          "text": "Review facts, pacing, and clarity; revise what distracts.",
+          "spoken": "Review facts, pacing, and clarity; revise what distracts.",
+          "hero": "the REVIEW card",
+          "typed": "REVIEW",
+          "gap_after": 0.45
+        },
+        {
+          "id": 7,
+          "text": "Keep what helps the message land.",
+          "spoken": "Keep what helps the message land.",
+          "hero": "the REFINE card",
+          "typed": "REFINE",
+          "gap_after": 0.45
+        }
+      ]
+    },
+    {
+      "take": "T04_close",
+      "lines": [
+        {
+          "id": 8,
+          "text": "Deliver finished work where its audience can find it.",
+          "spoken": "Deliver finished work where its audience can find it.",
+          "hero": "the DELIVERY card and the full process",
+          "typed": "DELIVER",
+          "gap_after": 0.6
+        }
+      ]
+    }
+  ],
+  "fact_notes": [
+    "The stages shown are an editorial workflow, not a claim that every production follows the same sequence. Source: skills/content-production/SKILL.md in this repository.",
+    "The cinematic-specific story, beat, asset, draft, review, and delivery practices follow skills/cinematic/SKILL.md and its references/story.md in this repository.",
+    "No statistics, quotations, named people, brands, events, or external visual evidence are used."
+  ]
+}
